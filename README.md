@@ -46,18 +46,17 @@ This analysis aims to answer:
 ## 📂 Project Structure
 
 ```text
-Swiggy-Sales-Analysis-EDA/
-│
-├── Swiggy_Data_Analysis.ipynb
-├── README.md
+Swiggy-Sales-Analysis/
 │
 ├── data/
-│   └── swiggy_data.xlsx
 │
 ├── presentation/
-│   └── Swiggy_PPT.pptx
 │
-└── screenshots/
+├── screenshots/
+│
+├── README.md
+│
+└── Swiggy_Data_Analysis.ipynb
 ```
 
 ---
